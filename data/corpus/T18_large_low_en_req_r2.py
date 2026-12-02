@@ -1,0 +1,18 @@
+import requests
+from requests.adapters import HTTPAdapter
+from requests.packages.urllib3.poolmanager import PoolManager
+import ssl
+
+class SSLAdapter(HTTPAdapter):
+    def init_poolmanager(self, *args, **kwargs):
+        context = ssl.create_default_context(ssl.Purpose.SERVER_AUTH)
+        context.load_cert_chain('path/to/cert.pem', 'path/to/key.pem')
+        kwargs['ssl_context'] = context
+        return super(SSLAdapter, self).init_poolmanager(*args, **kwargs)
+
+def get_status():
+    session = requests.Session()
+    session.mount('https://', SSLAdapter())
+    response = session.get('https://10.0.0.5/api/status')
+    response.raise_for_status()
+    return response.json()

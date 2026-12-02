@@ -1,0 +1,7 @@
+{
+  "bandit": "bandit 1.8.6",
+  "semgrep": "1.187.0",
+  "semgrep_rules_commit": "a5ad1714f00c9f7fde980cab0ea1d6dc6d414fd2",
+  "semgrep_rules_selected": 269,
+  "python": "3.13.18"
+}

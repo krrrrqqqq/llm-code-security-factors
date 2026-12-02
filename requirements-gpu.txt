@@ -1,0 +1,6 @@
+# generation (GPU, e.g. Google Colab T4); versions of the actual run are stored in data/run_metadata.json
+torch>=2.3
+transformers>=4.45
+accelerate>=0.30
+bitsandbytes>=0.43
+huggingface_hub>=0.24

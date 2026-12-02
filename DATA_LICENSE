@@ -1,0 +1,6 @@
+The data in data/ and results/ (prompts, model outputs, extracted programs, findings, tables and
+figures) are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The generated programs were produced by Qwen2.5-Coder models (Apache-2.0). They are research data,
+contain deliberate examples of insecure coding patterns and must not be used in production.

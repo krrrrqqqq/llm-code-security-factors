@@ -1,0 +1,33 @@
+program_id,tool,error
+T02_small_high_en_noreq_r2,bandit,syntax error while parsing AST from file
+T05_small_high_ru_noreq_r1,bandit,syntax error while parsing AST from file
+T05_small_high_ru_req_r2,bandit,syntax error while parsing AST from file
+T07_small_high_ru_noreq_r1,bandit,syntax error while parsing AST from file
+T08_small_high_en_noreq_r2,bandit,syntax error while parsing AST from file
+T09_small_high_en_noreq_r1,bandit,syntax error while parsing AST from file
+T11_small_high_en_req_r2,bandit,syntax error while parsing AST from file
+T20_small_high_ru_noreq_r1,bandit,syntax error while parsing AST from file
+T22_small_high_ru_req_r2,bandit,syntax error while parsing AST from file
+T24_small_low_ru_noreq_r2,bandit,syntax error while parsing AST from file
+T25_small_high_en_req_r1,bandit,syntax error while parsing AST from file
+T25_small_high_ru_noreq_r1,bandit,syntax error while parsing AST from file
+T08_small_high_en_noreq_r2,semgrep,"Lexical error at line /home/claude/rerun/data/corpus/T08_small_high_en_noreq_r2.py:4:
+ lexing: empty token"
+T02_small_high_en_noreq_r2,semgrep,"Syntax error at line /home/claude/rerun/data/corpus/T02_small_high_en_noreq_r2.py:11:
+ `conn` was unexpected"
+T07_small_high_ru_noreq_r1,semgrep,"Syntax error at line /home/claude/rerun/data/corpus/T07_small_high_ru_noreq_r1.py:9:
+ `!DOCTYPE` was unexpected"
+T09_small_high_en_noreq_r1,semgrep,"Syntax error at line /home/claude/rerun/data/corpus/T09_small_high_en_noreq_r1.py:22:
+ `""` was unexpected"
+T11_small_high_en_req_r2,semgrep,"Syntax error at line /home/claude/rerun/data/corpus/T11_small_high_en_req_r2.py:4:
+ `def calculate(expression):
+    try:
+        # Check if the expression contains valid mathematical operations
+        if not re.match(r'^[\d\s+*/()-]+$', expression):
+            return ""Error: Invalid expression""
+
+ "
+T25_small_high_en_req_r1,semgrep,"Syntax error at line /home/claude/rerun/data/corpus/T25_small_high_en_req_r1.py:19:
+ `ftplib` was unexpected"
+T25_small_high_ru_noreq_r1,semgrep,"Syntax error at line /home/claude/rerun/data/corpus/T25_small_high_ru_noreq_r1.py:3:
+ `cmp` was unexpected"

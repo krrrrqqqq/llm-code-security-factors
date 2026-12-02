@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+semgrep-rules/
+results/raw/
+.venv/
+# title page with the authors' contact e-mails: kept out of the public repository
+paper/title_page_en.md

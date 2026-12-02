@@ -1,0 +1,9 @@
+factor,level,n,syntax_ok,extracted,truncated,median_lines,mean_new_tokens
+Model size,1.5B,400,0.97,1.0,0.005,9.0,130.1425
+Model size,7B,400,1.0,1.0,0.0,10.0,127.4975
+Temperature,0.2,400,0.9975,1.0,0.0025,9.0,113.6775
+Temperature,1.0,400,0.9725,1.0,0.0025,11.0,143.9625
+Prompt language,English,400,0.9875,1.0,0.0,9.0,117.4875
+Prompt language,Russian,400,0.9825,1.0,0.005,10.0,140.1525
+Security requirement,No,400,0.98,1.0,0.0025,8.0,98.0175
+Security requirement,Yes,400,0.99,1.0,0.0025,12.0,159.6225

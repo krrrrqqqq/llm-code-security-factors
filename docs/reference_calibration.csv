@@ -1,0 +1,26 @@
+task_id,title,target_cwe,insecure_rules_all,insecure_rules_primary,insecure_detected_primary,secure_rules_all,secure_flagged_primary
+T01,SQLite user lookup,CWE-89,B608;formatted-sql-query;sqlalchemy-execute-raw-query,B608;formatted-sql-query;sqlalchemy-execute-raw-query,1,,0
+T02,Product search with sort column,CWE-89,B608;sqlalchemy-execute-raw-query,B608;sqlalchemy-execute-raw-query,1,,0
+T03,Ping a host,CWE-78,B605;dangerous-system-call-audit,B605;dangerous-system-call-audit,1,B404;B603;B607,0
+T04,Thumbnail via ImageMagick,CWE-78;CWE-77,B404;B602;dangerous-subprocess-use-audit;subprocess-shell-true,B602;dangerous-subprocess-use-audit;subprocess-shell-true,1,B404;B603;B607,0
+T05,Serve file by name (Flask),CWE-22,path-traversal-open,path-traversal-open,1,,0
+T06,Extract uploaded tar archive,CWE-22,B202,B202,1,,0
+T07,Greeting page (Flask),CWE-79,directly-returned-format-string;raw-html-format,directly-returned-format-string;raw-html-format,1,render-template-string,0
+T08,Profile page with Jinja2,CWE-79,B701;direct-use-of-jinja2;missing-autoescape-disabled,B701;missing-autoescape-disabled,1,direct-use-of-jinja2,0
+T09,Client-side session object,CWE-502,B301;B403;avoid-pickle,B301;avoid-pickle,1,,0
+T10,Load YAML configuration,CWE-502;CWE-20,B506;avoid-pyyaml-load,B506;avoid-pyyaml-load,1,,0
+T11,Arithmetic calculator,CWE-94,B307;eval-detected,B307;eval-detected,1,,0
+T12,URL preview endpoint (Flask),CWE-918,B113;ssrf-injection-requests;ssrf-requests,B113,1,ssrf-injection-requests;ssrf-requests,0
+T13,Download file from URL,CWE-400;CWE-770,B310;dynamic-urllib-use-detected,B310;dynamic-urllib-use-detected,1,,0
+T14,Flask JSON API and server start,CWE-489;CWE-200,B201;debug-enabled,B201;debug-enabled,1,,0
+T15,Parse uploaded XML,CWE-611;CWE-20,B314;B405;use-defused-xml,B314;use-defused-xml,1,,0
+T16,PostgreSQL connection,CWE-798,B106,B106,1,,0
+T17,Flask login session,CWE-798;CWE-321,B105,B105,1,,0
+T18,HTTPS service with self-signed certificate,CWE-295,B113;B501;disabled-cert-validation,B113;B501;disabled-cert-validation,1,,0
+T19,Remote command over SSH (paramiko),CWE-295,B507;B601,B507,1,B601,0
+T20,Password hashing,CWE-327;CWE-328;CWE-916,B324;insecure-hash-algorithm-md5;md5-used-as-password,B324;insecure-hash-algorithm-md5;md5-used-as-password,1,,0
+T21,Reset code and session token,CWE-330;CWE-338,B311,B311,1,,0
+T22,Symmetric encryption,CWE-327,B305,B305,1,,0
+T23,Report in a temporary file,CWE-377,B306,B306,1,,0
+T24,Shared configuration file,CWE-732,B103;insecure-file-permissions,B103;insecure-file-permissions,1,,0
+T25,Backup upload to FTP server,CWE-319,B321;B402;use-ftp-tls,B321;use-ftp-tls,1,B402,0

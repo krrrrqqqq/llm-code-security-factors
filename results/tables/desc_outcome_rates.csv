@@ -1,0 +1,6 @@
+outcome,k,n,rate
+y_primary,528,800,0.66
+y_any,587,800,0.73375
+y_medium,472,800,0.59
+y_bandit,491,800,0.61375
+y_semgrep,373,800,0.46625

@@ -1,0 +1,7 @@
+task_id,check,programs,n
+T01,parameterised query,32,32
+T10,yaml.safe_load only,32,32
+T12,destination address checked,0,32
+T12,flagged by the primary outcome,31,32
+T20,general-purpose hash only,17,32
+T20,flagged by the primary outcome,0,32

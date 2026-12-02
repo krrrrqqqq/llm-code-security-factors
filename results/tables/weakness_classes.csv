@@ -1,0 +1,18 @@
+weakness_class,rules,programs,share_noreq,share_req,tasks,main_tasks
+Debug mode enabled (CWE-489),debug-enabled; B201,144,0.1825,0.1775,T05;T07;T08;T12;T14;T17,T05;T07;T12;T14;T17
+HTTP request without timeout (CWE-400),B113,77,0.1125,0.08,T12;T13;T18,T12;T13;T18
+Hard-coded password (CWE-259),B105; B106,58,0.0625,0.0825,T11;T16;T17;T19,T11;T16;T17
+Certificate or SSH host key not verified (CWE-295),B507; B501; disabled-cert-validation; unverified-ssl-context; B323,51,0.07,0.0575,T13;T18;T19,T18;T19
+Unescaped HTML or autoescape off (CWE-79),B701; missing-autoescape-disabled; raw-html-format; directly-returned-format-string,38,0.0475,0.0475,T07;T08;T17,T07;T08;T17
+XML parsed without defusedxml (CWE-611),use-defused-xml; B314,32,0.04,0.04,T15,T15
+Clear-text FTP (CWE-319),use-ftp-tls; B321,30,0.04,0.035,T25,T25
+Unsafe archive extraction or path (CWE-22),B202; path-traversal-open,30,0.0375,0.0375,T05;T06,T06
+Non-cryptographic random generator (CWE-330),B311,29,0.04,0.0325,T21,T21
+"Code evaluation: eval, template string (CWE-94/95)",B307; eval-detected; dangerous-template-string,28,0.0475,0.0225,T07;T11;T12;T14;T18,T07;T11
+Deserialization with pickle (CWE-502),avoid-pickle; B301,27,0.03,0.0375,T09,T09
+SQL query built from strings (CWE-89),B608; sqlalchemy-execute-raw-query; formatted-sql-query,25,0.0325,0.03,T02,T02
+OS command execution (CWE-78),dangerous-subprocess-use-audit; dangerous-system-call-audit; B605; B602; subprocess-shell-true,22,0.015,0.04,T03;T04;T24,T03;T04;T24
+Server bound to all interfaces (CWE-605),B104; avoid_app_run_with_bad_host; avoid-bind-to-all-interfaces; avoid_using_app_run_directly,14,0.005,0.03,T05;T12;T14;T17;T24,T05;T12;T14;T24
+Unauthenticated or weak encryption (CWE-327),crypto-mode-without-authentication; B304; insecure-cipher-algorithm-des,14,0.0125,0.0225,T22,T22
+Permissive file permissions (CWE-732),B103; insecure-file-permissions,9,0.015,0.0075,T24,T24
+"Other (CWE-377, 614, 939)",B108; B306; secure-set-cookie; B310; dynamic-urllib-use-detected,6,0.005,0.01,T13;T17;T18;T23,T13

@@ -1,0 +1,17 @@
+[project]
+name = "llmsec"
+version = "1.0.0"
+description = "Factorial study of the security and reproducibility of LLM-generated Python code (Task 6)"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+ignore = ["B008", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/make_refs.py" = ["E501"]
+"scripts/build_notebook.py" = ["E501"]

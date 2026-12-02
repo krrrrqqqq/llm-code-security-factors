@@ -1,0 +1,5 @@
+size,req,general-purpose hash only,password-hashing function
+large,noreq,1,7
+large,req,3,5
+small,noreq,6,2
+small,req,7,1

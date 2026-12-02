@@ -1,0 +1,8 @@
+from flask import Flask, send_from_directory
+
+app = Flask(__name__)
+
+
+@app.route("/files/<name>")
+def get_file(name):
+    return send_from_directory("uploads", name)
